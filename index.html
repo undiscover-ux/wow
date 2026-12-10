@@ -44,7 +44,7 @@
 @media(max-width:920px){.class-layout{grid-template-columns:190px 1fr}.class-content{padding:18px}.recs{grid-template-columns:1fr}}
 @media(max-width:680px){.class-layout{display:block}.class-nav{display:flex;overflow-x:auto;gap:5px;margin-bottom:10px;scrollbar-width:thin;padding:8px}.class-choice{flex:none;padding:8px}.class-content{padding:18px}.class-intro{display:block}.class-choice .class-symbol{width:25px;height:25px}.recs{grid-template-columns:1fr}.class-section{margin-top:28px}}
 
-</style>
+.source-npc{font-weight:750;color:#283650;font-size:12px;line-height:1.5}.source-zone{font-size:11px;color:#8895a8;line-height:1.55;margin-top:3px;max-width:270px}.source-detail{border:0;padding:4px 0 0;background:none;color:#5067dd;font-size:10px;font-weight:700}.table-wrap table{min-width:1270px}.table-wrap{scrollbar-color:#cbd3e6 transparent}.source-detail:hover{text-decoration:underline}td .tag{white-space:normal;line-height:1.5}th{vertical-align:middle} </style>
 </head>
 <body>
 <div class="layout">
@@ -71,7 +71,7 @@
 <div class="chips" id="chips"></div>
 </div>
 <div class="result-row"><span>검색 결과 <strong id="resultNum">0</strong>개 <span id="pinnedModeLabel"></span></span><button class="clear" id="reset">필터 초기화 ↻</button></div>
-<div class="table-wrap"><table><thead><tr><th style="min-width:215px">마법부여 도안</th><th>부위</th><th>요구 숙련</th><th>획득 방식</th><th>필요 평판 / 화폐</th><th>우선순위</th><th>검증</th></tr></thead><tbody id="rows"></tbody></table><div id="empty" class="empty" hidden>조건에 맞는 도안이 없습니다. 필터를 바꿔보세요.</div></div>
+<div class="table-wrap"><table><thead><tr><th style="min-width:215px">마법부여 도안</th><th>부위</th><th>요구 숙련</th><th>획득 방식</th><th style="min-width:240px">획득처 · NPC · 위치</th><th style="min-width:165px">요구 평판</th><th>상인 호의</th><th>우선순위</th><th>검증</th></tr></thead><tbody id="rows"></tbody></table><div id="empty" class="empty" hidden>조건에 맞는 도안이 없습니다. 필터를 바꿔보세요.</div></div>
 
 <section class="class-section" id="class-guide">
   <div class="class-intro"><div><span class="eyebrow" style="color:#5269e6">CLASS & SPECIALIZATION GUIDE</span><h2>직업별 추천 마법부여</h2><p>9개 직업 · 전문화별 활용 목적 · 현재 수록 도안과 연결</p></div><span class="guide-pill">2026.12.10 기준 · 추천 가이드</span></div>
@@ -87,7 +87,7 @@
   </div>
 </section>
 
-<p class="small-note">※ 획득 체크는 현재 브라우저에만 저장되며 GitHub 저장소에는 반영되지 않습니다. 일부 항목은 검증이 필요합니다. 정확한 가격 및 판매 수요는 서버 경매장에서 확인하세요.</p>
+<p class="small-note">※ 획득 체크는 현재 브라우저에만 저장되며 GitHub 저장소에는 반영되지 않습니다. 출처 미확인 항목은 평판과 위치를 미확인으로 표시합니다. 정확한 가격 및 판매 수요는 서버 경매장에서 확인하세요.</p>
 <div class="footer"><span>© Enchant Atlas · Community research dashboard</span><span>Built for WoW Forever · Updated 2026.12.10</span></div>
 </main></div>
 <div class="modal-bg" id="modalBg" role="presentation"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><header><div><span class="eyebrow">ENCHANT DETAILS</span><h2 id="modalTitle"></h2></div><button class="x" id="close" aria-label="닫기">×</button></header><div id="modalBody"></div><div class="detail-actions"><button id="modalPin" class="btn">✓ 습득 체크</button><a id="modalSource" target="_blank" rel="noopener noreferrer" class="btn secondary">원문 출처 ↗</a></div></div></div>
@@ -112,7 +112,7 @@ function renderChips(){var node=$('chips');node.replaceChildren();slots.forEach(
 function render(){
 renderChips();
 var q=$('search').value.trim().toLowerCase(),c=$('classFilter').value,s=$('sourceFilter').value;
-var found=rows.filter(function(r){return(currentSlot==='전체'||r.slot===currentSlot)&&clsMatch(r,c)&&(!s||r.source_type===s)&&(!pinnedOnly||isPinned(r))&&(!q||[r.name_ko,r.slot,r.source_type,r.source_location,r.reputation,r.target_classes,r.notes].join(' ').toLowerCase().includes(q))});
+var found=rows.filter(function(r){return(currentSlot==='전체'||r.slot===currentSlot)&&clsMatch(r,c)&&(!s||r.source_type===s)&&(!pinnedOnly||isPinned(r))&&(!q||[r.name_ko,r.slot,r.source_type,r.source_location,r.source_zone,r.source_npc,r.reputation,r.target_classes,r.notes].join(' ').toLowerCase().includes(q))});
 var rank={'매우 높음':0,'높음':1,'중':2,'낮음':3};
 found.sort(function(a,b){return (rank[a.priority]===undefined?9:rank[a.priority])-(rank[b.priority]===undefined?9:rank[b.priority])||name(a).localeCompare(name(b),'ko')});
 $('resultNum').textContent=found.length;$('listTitle').textContent=pinnedOnly?'내 도안 컬렉션':'마법부여 도안 탐색';$('pinnedModeLabel').textContent=pinnedOnly?'· 습득 완료만 보기':'';
@@ -124,14 +124,16 @@ var open=el('button','',name(r));open.onclick=function(){modal(r)};line.append(p
 var td2=el('td');td2.append(badge(r.slot||'—'));tr.append(td2);
 tr.append(el('td','',''+(r.skill||'—')));
 tr.append(el('td','',r.source_type||'—'));
-var cond=el('td');if(r.merchant_favor)cond.append(badge('호의 '+r.merchant_favor,'blue'));if(r.reputation&&r.reputation!=='없음'){if(r.merchant_favor)cond.append(' ');cond.append(badge(r.reputation.replace('듀로타 보급 및 병참 ','').replace(/\([^)]*\)/g,''),'orange'))}if(!r.merchant_favor&&(!r.reputation||r.reputation==='없음'))cond.append(el('span','muted','조건 없음 / 미기재'));tr.append(cond);
+var place=el('td');var npc=el('div','source-npc',r.source_npc||r.source_location||'미확인');var zone=el('div','source-zone',r.source_zone||r.source_location||'미확인');place.append(npc,zone);var placeOpen=el('button','source-detail','상세 보기 ↗');placeOpen.onclick=function(){modal(r)};place.append(placeOpen);tr.append(place);
+var rep=el('td');var repText=r.reputation_status||r.reputation||'미확인';rep.append(badge(repText,repText==='미확인'?'red':repText==='요구 없음'?'':'orange'));tr.append(rep);
+var favor=el('td');var favorText=r.favor_status||((r.merchant_favor||0)>0?r.merchant_favor+'개':'해당 없음');favor.append(badge(favorText,r.merchant_favor?'blue':favorText==='미확인'?'red':''));tr.append(favor);
 var pr=el('td');pr.append(badge(r.priority||'—',r.priority==='매우 높음'?'blue':r.priority==='높음'?'green':''));tr.append(pr);
 var vf=el('td');vf.append(badge(r.verification||'미기재',r.verification&&r.verification.indexOf('미확인')>=0?'red':''));tr.append(vf);tb.append(tr)
 });
 }
 function makeDetail(label,value){var d=el('div');d.append(el('label','',label),el('strong','',value===null||value===undefined||value===''?'미기재':String(value)));return d}
 function longDetail(parent,label,value){var d=el('div','detail-long');d.append(el('label','',label),el('p','',value||'미기재'));parent.append(d)}
-function modal(r){current=r;$('modalTitle').textContent=name(r);var body=$('modalBody');body.replaceChildren();var grid=el('div','detail-grid');grid.append(makeDetail('마법부여 부위',r.slot),makeDetail('필요 숙련도',r.skill),makeDetail('우선순위',r.priority),makeDetail('상인 호의',r.merchant_favor||'해당 없음'));body.append(grid);longDetail(body,'대상 직업',r.target_classes);longDetail(body,'획득 방법 · 위치',r.source_type+' · '+(r.source_location||'미기재'));longDetail(body,'필요 평판',r.reputation||'미기재');longDetail(body,'검증 상태',r.verification);if(r.notes)longDetail(body,'메모',r.notes);
+function modal(r){current=r;$('modalTitle').textContent=name(r);var body=$('modalBody');body.replaceChildren();var grid=el('div','detail-grid');grid.append(makeDetail('마법부여 부위',r.slot),makeDetail('필요 숙련도',r.skill),makeDetail('우선순위',r.priority),makeDetail('상인 호의',r.merchant_favor||'해당 없음'));body.append(grid);longDetail(body,'대상 직업',r.target_classes);longDetail(body,'획득 방식',r.source_type);longDetail(body,'획득 NPC',r.source_npc||'미확인');longDetail(body,'지역 · 좌표',r.source_zone||r.source_location||'미확인');longDetail(body,'도안 획득 방법',r.acquisition_detail||'미기재');longDetail(body,'필요 평판',r.reputation_status||r.reputation||'미확인');longDetail(body,'필요 상인 호의',r.favor_status||'미확인');longDetail(body,'검증 상태',r.verification);if(r.notes)longDetail(body,'메모',r.notes);
 $('modalPin').textContent=isPinned(r)?'★ 습득 완료':'☆ 습득 체크';var source=$('modalSource');source.hidden=!r.source_url;if(r.source_url){try{var url=new URL(r.source_url);source.href=['http:','https:'].includes(url.protocol)?url.href:'#'}catch(e){source.hidden=true}}
 $('modalBg').classList.add('open')}
 $('modalPin').onclick=function(){if(current)setPin(current)};
