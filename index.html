@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f8fb">
+<title>Enchant Atlas — WoW Forever</title>
+<meta name="description" content="와우 포에버 마법부여 도안 48종을 탐색하고 획득 조건을 관리하세요.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap');
+:root{--bg:#f5f6f9;--paper:#fff;--ink:#152037;--muted:#7b8496;--line:#e9edf3;--blue:#445de8;--blue-bg:#eef0ff;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 'DM Sans','Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.layout{display:flex;min-height:100vh}.sidebar{width:244px;background:#11192b;color:#d2d9e6;padding:33px 18px;position:sticky;top:0;height:100vh;flex:none;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:12px;padding:1px 10px 33px}.brand-icon{width:37px;height:37px;display:grid;place-items:center;background:linear-gradient(135deg,#6a80ff,#3349ce);border-radius:12px;color:white;font-size:22px;box-shadow:0 7px 22px #3349ce55}.brand-name{font-weight:800;color:#fff;letter-spacing:-.6px;font-size:17px;line-height:1.2}.brand-sub{font-size:10px;letter-spacing:1.5px;color:#8291ab;margin-top:4px}.nav-caption{font-size:10px;letter-spacing:1.8px;color:#77849c;font-weight:800;padding:10px 14px}.nav{display:flex;align-items:center;gap:12px;border:0;background:transparent;color:#aeb9cd;padding:12px 14px;border-radius:10px;width:100%;text-align:left;margin:3px 0}.nav.active{color:white;background:#24304a}.nav:hover{background:#27324a;color:white}.nav svg{width:17px;height:17px;opacity:.85}.nav .count{margin-left:auto;font-size:11px;background:#34415a;border-radius:7px;padding:1px 7px}.sidebar-foot{margin-top:auto;padding:18px 13px;border-top:1px solid #2b354b;color:#9aa7be;font-size:12px}.sidebar-foot b{color:#fff}.main{flex:1;min-width:0;padding:28px max(28px,calc((100vw - 1500px)/2));max-width:1600px;margin:0 auto}.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:32px}.eyebrow{font-size:11px;letter-spacing:1.8px;font-weight:800;color:#8994a8}.top-link{color:#627086;font-size:12px;display:flex;gap:8px;align-items:center}.top-link:hover{color:var(--blue)}.hero{display:flex;justify-content:space-between;gap:32px;align-items:center;margin-bottom:26px}.hero h1{font-size:clamp(28px,3vw,43px);letter-spacing:-1.7px;line-height:1.2;margin:9px 0 12px;font-weight:800}.hero p{font-size:14px;color:#788397;margin:0;max-width:680px}.hero-mark{width:92px;height:92px;flex:none;border-radius:28px;background:radial-gradient(circle at 30% 28%,#97aaff,#445ce8 53%,#253c9a);display:grid;place-items:center;color:white;box-shadow:0 14px 36px #5269dd44}.hero-mark svg{width:45px;height:45px}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:27px 0 32px}.stat{padding:21px 22px;border-radius:var(--radius);background:white;border:1px solid var(--line);min-width:0}.stat-top{display:flex;align-items:center;gap:10px;color:#7c889e;font-size:12px;font-weight:600;white-space:nowrap}.stat-icon{width:31px;height:31px;background:#f1f3fb;border-radius:10px;display:grid;place-items:center;color:#5d6da8}.stat-num{font-size:31px;font-weight:800;line-height:1.35;letter-spacing:-1px;margin-top:11px}.stat-desc{font-size:11px;color:#9aa4b5;margin-top:3px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:10px;margin:24px 0 15px}.section-head h2{font-size:18px;letter-spacing:-.5px;margin:0}.section-head p{font-size:12px;color:#8792a5;margin:4px 0 0}.legend{display:flex;gap:14px;color:#8692a5;font-size:11px;align-items:center}.dot{width:7px;height:7px;border-radius:10px;display:inline-block;margin-right:4px;background:#536df0}.dot.gray{background:#c2cad9}.controls{background:white;border:1px solid var(--line);border-radius:var(--radius) var(--radius) 0 0;padding:20px 20px 15px}.control-top{display:flex;gap:10px;align-items:center;justify-content:space-between}.search{display:flex;align-items:center;gap:10px;border:1px solid #e1e6ef;background:#fafbfe;border-radius:11px;padding:0 13px;flex:1;max-width:420px}.search svg{width:18px;height:18px;color:#99a4b6}.search input{width:100%;height:41px;outline:0;border:0;background:transparent;color:var(--ink)}.search input::placeholder{color:#9ba5b6}.selects{display:flex;gap:8px}.selects select{border:1px solid #e1e6ef;border-radius:10px;background:white;padding:10px 28px 10px 12px;color:#546175;font-size:12px;max-width:170px}.chips{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin-top:17px}.chip{border:1px solid #e9ecf3;background:white;color:#798599;border-radius:999px;font-size:12px;font-weight:600;padding:6px 13px;transition:all .15s}.chip.selected{background:var(--blue-bg);color:var(--blue);border-color:#dce1ff}.chip:hover{border-color:#899aef}.result-row{display:flex;justify-content:space-between;align-items:center;padding:15px 20px;background:white;border-left:1px solid var(--line);border-right:1px solid var(--line);font-size:12px;color:#8590a2}.result-row strong{color:#273449}.clear{border:0;background:transparent;color:var(--blue);font-weight:700}.table-wrap{border:1px solid var(--line);border-top:0;border-radius:0 0 var(--radius) var(--radius);overflow-x:auto;background:#fff}table{border-collapse:collapse;width:100%;text-align:left;min-width:890px}thead{background:#f9fafc}th{font-size:11px;letter-spacing:.2px;color:#919bac;font-weight:700;padding:15px 19px;white-space:nowrap;border-bottom:1px solid var(--line)}td{padding:16px 19px;border-bottom:1px solid #f0f2f6;font-size:12px;vertical-align:middle;color:#5d6a80}tbody tr:last-child td{border-bottom:0}tbody tr:hover{background:#fbfcff}.recipe-name{font-size:13px;color:#1d2a42;font-weight:800;display:flex;align-items:center;gap:8px;white-space:nowrap}.recipe-name button{border:0;background:none;text-align:left;color:inherit;font-weight:inherit;padding:0}.recipe-name button:hover{color:var(--blue)}.pin{font-size:18px;color:#c3cbd8;background:none;border:none;padding:0;line-height:1}.pin.on{color:#4c63e8}.tag{display:inline-flex;align-items:center;border-radius:7px;padding:3px 8px;font-size:11px;font-weight:700;white-space:nowrap;background:#f1f3f7;color:#728098}.tag.blue{background:#edf0ff;color:#4b61dd}.tag.orange{background:#fff2df;color:#b07925}.tag.green{background:#e8f8f0;color:#228b62}.tag.red{background:#fff1f0;color:#c46d65}.muted{color:#a3adbc}.small-note{margin:17px 2px 35px;color:#98a3b3;font-size:11px}.footer{border-top:1px solid #e3e7ed;padding:19px 0;color:#98a4b5;display:flex;justify-content:space-between;gap:15px;font-size:11px}.empty{padding:50px 25px;text-align:center;color:#97a1b1}.modal-bg{position:fixed;inset:0;background:#11192b88;z-index:5;display:none;align-items:center;justify-content:center;padding:16px}.modal-bg.open{display:flex}.modal{background:white;border-radius:21px;width:min(560px,100%);max-height:85vh;overflow:auto;padding:28px;box-shadow:0 20px 90px #0f183355}.modal header{display:flex;justify-content:space-between;gap:10px;align-items:start}.modal h2{margin:5px 0 12px;font-size:24px;letter-spacing:-.8px}.modal .x{border:0;background:#f2f4f8;border-radius:9px;font-size:21px;width:32px;height:32px;color:#728096}.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:21px 0}.detail-grid div{padding:15px;background:#f7f8fb;border-radius:12px}.detail-grid label{display:block;color:#8995a7;font-size:11px;margin-bottom:5px}.detail-grid strong{font-size:13px;overflow-wrap:anywhere}.detail-long{margin:19px 0}.detail-long label{font-size:11px;font-weight:700;color:#929caf;display:block;margin-bottom:5px}.detail-long p{margin:0;font-size:13px;line-height:1.8;overflow-wrap:anywhere}.detail-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.btn{border-radius:10px;background:#465fe8;color:white;padding:11px 16px;border:0;font-weight:700;font-size:12px}.btn.secondary{background:#eff1f7;color:#42506a}.notice{background:#f0f2fe;color:#5261aa;border-radius:12px;padding:13px 16px;font-size:12px;margin-bottom:17px}.icon{width:17px;height:17px;display:inline-block}
+@media(max-width:1100px){.sidebar{width:205px}.main{padding:25px}.stat{padding:18px}.stat-num{font-size:27px}}
+@media(max-width:760px){.layout{display:block}.sidebar{position:relative;width:100%;height:auto;padding:15px 19px}.brand{padding:0}.sidebar .nav-caption,.sidebar .nav,.sidebar-foot{display:none}.main{padding:22px 16px}.topbar{margin-bottom:22px}.hero-mark{width:62px;height:62px;border-radius:19px}.hero-mark svg{width:31px}.hero{gap:10px}.hero h1{font-size:29px}.hero p{font-size:12px}.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:22px 0 29px}.stat{padding:15px}.stat-num{font-size:25px}.stat-top{font-size:11px}.section-head{align-items:start}.legend{display:none}.control-top{flex-direction:column;align-items:stretch}.search{max-width:none}.selects{width:100%}.selects select{flex:1;min-width:0;max-width:none}.controls{padding:14px}.chips{margin-top:13px}.result-row{padding:13px 14px}.footer{display:block}.modal{padding:21px}.detail-grid{gap:8px}.detail-grid div{padding:11px}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+<div class="brand"><div class="brand-icon">✦</div><div><div class="brand-name">Enchant Atlas</div><div class="brand-sub">WOW FOREVER DATABASE</div></div></div>
+<div class="nav-caption">WORKSPACE</div>
+<button class="nav active" id="navAll"><span>▦</span> 전체 도안 <span class="count" id="navCount">48</span></button>
+<button class="nav" id="navPinned"><span>✧</span> 내 도안 컬렉션 <span class="count" id="pinCount">0</span></button>
+<div class="sidebar-foot"><div style="margin-bottom:7px">DATABASE STATUS <span style="color:#63dbaa">●</span></div><b>2026. 12. 10</b><div>포에버 서버 기준 · 참고용 데이터</div></div>
+</aside>
+<main class="main">
+<div class="topbar"><span class="eyebrow">DASHBOARD / ENCHANTING</span><a class="top-link" href="https://github.com/undiscover-ux/wow" target="_blank" rel="noopener">↗ GitHub Repository</a></div>
+<div class="hero"><div><span class="eyebrow" style="color:#536bea">YOUR ENCHANTING COMPANION</span><h1>도안 수집을 더 스마트하게.</h1><p>직업별 인기 마부부터 평판, 상인 호의, 드롭 위치까지.<br>필요한 정보를 한눈에 살펴보고 습득한 도안을 관리하세요.</p></div><div class="hero-mark"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M25 4 10 26h13l-2 18 18-27H26l-1-13Z" fill="#ffffff44" stroke-linejoin="round"/></svg></div></div>
+<div class="stats">
+<div class="stat"><div class="stat-top"><span class="stat-icon">▦</span> 전체 도안</div><div class="stat-num" id="totalStat">—</div><div class="stat-desc">등록된 마법부여 제작법</div></div>
+<div class="stat"><div class="stat-top"><span class="stat-icon">◆</span> 우선 확보 후보</div><div class="stat-num" id="highStat">—</div><div class="stat-desc">높음 / 매우 높음</div></div>
+<div class="stat"><div class="stat-top"><span class="stat-icon">✦</span> 상인 호의 도안</div><div class="stat-num" id="favorStat">—</div><div class="stat-desc">보급 평판 및 화폐 조건</div></div>
+<div class="stat"><div class="stat-top"><span class="stat-icon">✓</span> 습득 체크</div><div class="stat-num" id="savedStat">0</div><div class="stat-desc">이 브라우저에 저장됨</div></div>
+</div>
+<div class="section-head"><div><h2 id="listTitle">마법부여 도안 탐색</h2><p>획득 방법과 우선순위를 비교하고 내 도안을 정리하세요.</p></div><div class="legend"><span><i class="dot"></i> 우선 확보</span><span><i class="dot gray"></i> 일반 후보</span></div></div>
+<div class="notice">이 목록은 전체 도감이 아닌 <b>수익 후보 48종</b>입니다. 도안별 검증 수준이 다르며, 우선순위는 실측 매출 순위가 아닙니다.</div>
+<div class="controls">
+<div class="control-top"><label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><input id="search" placeholder="마부 이름, 획득처, 평판 검색…" autocomplete="off"></label><div class="selects"><select id="classFilter" aria-label="직업"><option value="">모든 직업</option></select><select id="sourceFilter" aria-label="획득처"><option value="">모든 획득 방식</option></select></div></div>
+<div class="chips" id="chips"></div>
+</div>
+<div class="result-row"><span>검색 결과 <strong id="resultNum">0</strong>개 <span id="pinnedModeLabel"></span></span><button class="clear" id="reset">필터 초기화 ↻</button></div>
+<div class="table-wrap"><table><thead><tr><th style="min-width:215px">마법부여 도안</th><th>부위</th><th>요구 숙련</th><th>획득 방식</th><th>필요 평판 / 화폐</th><th>우선순위</th><th>검증</th></tr></thead><tbody id="rows"></tbody></table><div id="empty" class="empty" hidden>조건에 맞는 도안이 없습니다. 필터를 바꿔보세요.</div></div>
+<p class="small-note">※ 획득 체크는 현재 브라우저에만 저장되며 GitHub 저장소에는 반영되지 않습니다. 일부 항목은 검증이 필요합니다. 정확한 가격 및 판매 수요는 서버 경매장에서 확인하세요.</p>
+<div class="footer"><span>© Enchant Atlas · Community research dashboard</span><span>Built for WoW Forever · Updated 2026.12.10</span></div>
+</main></div>
+<div class="modal-bg" id="modalBg" role="presentation"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><header><div><span class="eyebrow">ENCHANT DETAILS</span><h2 id="modalTitle"></h2></div><button class="x" id="close" aria-label="닫기">×</button></header><div id="modalBody"></div><div class="detail-actions"><button id="modalPin" class="btn">✓ 습득 체크</button><a id="modalSource" target="_blank" rel="noopener noreferrer" class="btn secondary">원문 출처 ↗</a></div></div></div>
+<script>
+(function(){
+'use strict';
+var rows=[],pins={},currentSlot='전체',pinnedOnly=false,current=null;
+var KEY='enchant-atlas-acquired-v1';
+try{pins=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){pins={}}
+var $=function(id){return document.getElementById(id)};
+var slots=['전체','무기','목걸이','손목','장화','장갑','망토','가슴','방패','기타'];
+var cls=['전사','성기사','사냥꾼','도적','사제','주술사','마법사','흑마법사','드루이드'];
+function el(tag,cl,txt){var e=document.createElement(tag);if(cl)e.className=cl;if(txt!==undefined)e.textContent=txt;return e}
+function name(r){return r.name_ko||'이름 미상'}
+function id(r){return name(r)+'|'+r.slot+'|'+r.source_type}
+function isPinned(r){return !!pins[id(r)]}
+function clsMatch(r,c){if(!c)return true;var s=r.target_classes||'';if(s.indexOf('전 직업')>=0||s.indexOf('범용')>=0)return true;var short={'흑마법사':'흑마','마법사':'법사'};return s.indexOf(short[c]||c)>=0 ||(s.indexOf('캐스터')>=0&&['흑마법사','마법사','사제','드루이드','주술사'].includes(c))||(s.indexOf('힐러')>=0&&['사제','성기사','드루이드','주술사'].includes(c))||(s.indexOf('탱커')>=0&&['전사','성기사','드루이드'].includes(c))}
+function badge(text,c){return el('span','tag '+(c||''),text)}
+function updatePins(){try{localStorage.setItem(KEY,JSON.stringify(pins))}catch(e){};var n=rows.filter(isPinned).length;$('pinCount').textContent=n;$('savedStat').textContent=n}
+function setPin(r){pins[id(r)]=!isPinned(r);updatePins();render();if(current)modal(r)}
+function renderChips(){var node=$('chips');node.replaceChildren();slots.forEach(function(s){if(s!=='전체'&&!rows.some(function(r){return r.slot===s}))return;var b=el('button','chip'+(s===currentSlot?' selected':''),s);b.onclick=function(){currentSlot=s;render()};node.append(b)})}
+function render(){
+renderChips();
+var q=$('search').value.trim().toLowerCase(),c=$('classFilter').value,s=$('sourceFilter').value;
+var found=rows.filter(function(r){return(currentSlot==='전체'||r.slot===currentSlot)&&clsMatch(r,c)&&(!s||r.source_type===s)&&(!pinnedOnly||isPinned(r))&&(!q||[r.name_ko,r.slot,r.source_type,r.source_location,r.reputation,r.target_classes,r.notes].join(' ').toLowerCase().includes(q))});
+var rank={'매우 높음':0,'높음':1,'중':2,'낮음':3};
+found.sort(function(a,b){return (rank[a.priority]===undefined?9:rank[a.priority])-(rank[b.priority]===undefined?9:rank[b.priority])||name(a).localeCompare(name(b),'ko')});
+$('resultNum').textContent=found.length;$('listTitle').textContent=pinnedOnly?'내 도안 컬렉션':'마법부여 도안 탐색';$('pinnedModeLabel').textContent=pinnedOnly?'· 습득 완료만 보기':'';
+$('navAll').classList.toggle('active',!pinnedOnly);$('navPinned').classList.toggle('active',pinnedOnly);
+var tb=$('rows');tb.replaceChildren();$('empty').hidden=found.length!==0;
+found.forEach(function(r){
+var tr=el('tr');var td1=el('td');var line=el('div','recipe-name');var pin=el('button','pin'+(isPinned(r)?' on':''),isPinned(r)?'★':'☆');pin.title=isPinned(r)?'습득 취소':'습득 완료 체크';pin.setAttribute('aria-label',pin.title);pin.onclick=function(){setPin(r)};
+var open=el('button','',name(r));open.onclick=function(){modal(r)};line.append(pin,open);td1.append(line);tr.append(td1);
+var td2=el('td');td2.append(badge(r.slot||'—'));tr.append(td2);
+tr.append(el('td','',''+(r.skill||'—')));
+tr.append(el('td','',r.source_type||'—'));
+var cond=el('td');if(r.merchant_favor)cond.append(badge('호의 '+r.merchant_favor,'blue'));if(r.reputation&&r.reputation!=='없음'){if(r.merchant_favor)cond.append(' ');cond.append(badge(r.reputation.replace('듀로타 보급 및 병참 ','').replace(/\([^)]*\)/g,''),'orange'))}if(!r.merchant_favor&&(!r.reputation||r.reputation==='없음'))cond.append(el('span','muted','조건 없음 / 미기재'));tr.append(cond);
+var pr=el('td');pr.append(badge(r.priority||'—',r.priority==='매우 높음'?'blue':r.priority==='높음'?'green':''));tr.append(pr);
+var vf=el('td');vf.append(badge(r.verification||'미기재',r.verification&&r.verification.indexOf('미확인')>=0?'red':''));tr.append(vf);tb.append(tr)
+});
+}
+function makeDetail(label,value){var d=el('div');d.append(el('label','',label),el('strong','',value===null||value===undefined||value===''?'미기재':String(value)));return d}
+function longDetail(parent,label,value){var d=el('div','detail-long');d.append(el('label','',label),el('p','',value||'미기재'));parent.append(d)}
+function modal(r){current=r;$('modalTitle').textContent=name(r);var body=$('modalBody');body.replaceChildren();var grid=el('div','detail-grid');grid.append(makeDetail('마법부여 부위',r.slot),makeDetail('필요 숙련도',r.skill),makeDetail('우선순위',r.priority),makeDetail('상인 호의',r.merchant_favor||'해당 없음'));body.append(grid);longDetail(body,'대상 직업',r.target_classes);longDetail(body,'획득 방법 · 위치',r.source_type+' · '+(r.source_location||'미기재'));longDetail(body,'필요 평판',r.reputation||'미기재');longDetail(body,'검증 상태',r.verification);if(r.notes)longDetail(body,'메모',r.notes);
+$('modalPin').textContent=isPinned(r)?'★ 습득 완료':'☆ 습득 체크';var source=$('modalSource');source.hidden=!r.source_url;if(r.source_url){try{var url=new URL(r.source_url);source.href=['http:','https:'].includes(url.protocol)?url.href:'#'}catch(e){source.hidden=true}}
+$('modalBg').classList.add('open')}
+$('modalPin').onclick=function(){if(current)setPin(current)};
+function close(){current=null;$('modalBg').classList.remove('open')}
+$('close').onclick=close;$('modalBg').onclick=function(e){if(e.target===$('modalBg'))close()};document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+$('search').oninput=render;$('classFilter').onchange=render;$('sourceFilter').onchange=render;
+$('reset').onclick=function(){$('search').value='';$('classFilter').value='';$('sourceFilter').value='';currentSlot='전체';render()};
+$('navAll').onclick=function(){pinnedOnly=false;render()};$('navPinned').onclick=function(){pinnedOnly=true;render()};
+fetch('./enchants.json').then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(function(d){
+rows=Array.isArray(d.recipes)?d.recipes:[];$('totalStat').textContent=rows.length;$('navCount').textContent=rows.length;$('highStat').textContent=rows.filter(function(r){return r.priority==='높음'||r.priority==='매우 높음'}).length;$('favorStat').textContent=rows.filter(function(r){return !!r.merchant_favor}).length;
+cls.forEach(function(c){var o=el('option','',c);o.value=c;$('classFilter').append(o)});
+Array.from(new Set(rows.map(function(r){return r.source_type}).filter(Boolean))).sort().forEach(function(s){var o=el('option','',s);o.value=s;$('sourceFilter').append(o)});
+updatePins();render()
+}).catch(function(e){$('empty').hidden=false;$('empty').textContent='데이터를 불러오지 못했습니다. GitHub Pages 주소에서 접속해주세요. ('+e.message+')';$('resultNum').textContent='0';$('totalStat').textContent='—';});
+})();
+</script>
+</body></html>
