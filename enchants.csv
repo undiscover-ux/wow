@@ -1,0 +1,51 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: enchants.csv>
+index,name_ko,slot,target_classes,skill,source_type,source_location,reputation,merchant_favor,priority,verification,notes,source_url
+0,목걸이 - 주문력,목걸이,흑마/법사/사제/드루이드/주술사,210,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",듀로타 보급 및 병참 약간 우호적(Friendly),120,높음,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+1,목걸이 - 치유력,목걸이,사제/성기사/주술사/드루이드,210,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",듀로타 보급 및 병참 약간 우호적(Friendly),120,높음,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+2,목걸이 - 힘,목걸이,전사/성기사/주술사,210,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",듀로타 보급 및 병참 약간 우호적(Friendly),120,중,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+3,목걸이 - 민첩성,목걸이,도적/사냥꾼/드루이드,210,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",듀로타 보급 및 병참 약간 우호적(Friendly),120,중,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+4,목걸이 - 튕겨내기,목걸이,전사/성기사,210,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",듀로타 보급 및 병참 약간 우호적(Friendly),120,중,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+5,무기 - 계시,무기,범용,140,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",없음,45,중,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+6,무기 - 회복,무기,범용,140,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",없음,45,중,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+7,무기 - 통찰,무기,범용,140,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",없음,45,중,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+8,장화 - 속도,장화,전 직업,280,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",듀로타 보급 및 병참 우호적(Honored),180,매우 높음,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+9,손목 - 상급 주문력,손목,흑마/법사/사제/드루이드/주술사,300,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",듀로타 보급 및 병참 우호적(Honored),240,매우 높음,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+10,손목 - 최상급 지능,손목,캐스터/힐러,300,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",듀로타 보급 및 병참 우호적(Honored),240,중,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+11,손목 - 최상급 튕겨내기,손목,탱커,300,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",듀로타 보급 및 병참 우호적(Honored),240,중,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+12,망토 - 민첩성,망토,도적/사냥꾼/드루이드,300,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",듀로타 보급 및 병참 우호적(Honored),240,높음,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+13,장갑 - 비전 마법 강화,장갑,법사/드루이드,300,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",듀로타 보급 및 병참 우호적(Honored),240,중,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+14,장갑 - 신성 마법 강화,장갑,사제/성기사,300,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",듀로타 보급 및 병참 우호적(Honored),240,중,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+15,장갑 - 자연 마법 강화,장갑,드루이드/주술사,300,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",듀로타 보급 및 병참 우호적(Honored),240,중,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+16,장갑 - 최상급 힘,장갑,전사/성기사/주술사,300,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",듀로타 보급 및 병참 우호적(Honored),240,높음,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+17,보조장비 - 지혜,보조장비,캐스터/힐러,300,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",듀로타 보급 및 병참 우호적(Honored),240,중,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+18,양손 무기 - 강력한 주문력,양손 무기,캐스터,300,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",듀로타 보급 및 병참 우호적(Honored),240,중,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+19,양손 무기 - 강력한 치유력,양손 무기,힐러,300,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",듀로타 보급 및 병참 우호적(Honored),240,중,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+20,양손 무기 - 주문 폭발,양손 무기,캐스터,300,상인 호의,"베네리스, 불모의 땅 십자로 교차로 서쪽 49.6,29.8",듀로타 보급 및 병참 우호적(Honored),240,중,출처 확인,,https://www.wow-professions.com/forever/npc/beneris
+21,무기 - 성전사,무기,전사/도적/성기사/주술사,300,드롭,서부 역병지대 붉은십자군 역술사; 동부 역병지대 붉은십자군 대마법사,없음,0,매우 높음,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+22,무기 - 생명력 흡수,무기,근접 PvP,300,드롭,스칼로맨스 일반 몬스터,없음,0,중,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+23,무기 - 최상급 공격력,무기,근접 딜러,300,드롭,검은바위 첨탑 일반 몬스터,없음,0,중,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+24,양손 무기 - 일급 지능,양손 무기,캐스터,300,드롭,스트라솔름 일반 몬스터,없음,0,중,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+25,양손 무기 - 일급 정신력,양손 무기,힐러,300,드롭,스칼로맨스 일반 몬스터,없음,0,중,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+26,무기 - 냉기의 한기,무기,근접 PvP,285,드롭,여명의 설원 고통받는 명가의 영혼(Anguished Highborne),없음,0,중,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+27,양손 무기 - 힘,양손 무기,전사/성기사,290,드롭,스칼로맨스 Spectral Tutor,없음,0,중,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+28,장갑 - 위협 수준,장갑,전사/성기사/드루이드 탱커,300,레이드 드롭,안퀴라즈 사원 제왕 베크닐라쉬,없음,0,높음,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+29,망토 - 미묘함,망토,딜러/힐러,300,레이드 드롭,안퀴라즈 사원 제왕 베클로어,없음,0,중,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+30,무기 - 힘,무기,전사/성기사/주술사,290,평판 상인,검은바위 나락 험상궂은 주정뱅이 선술집 로크토스,토륨 대장조합 약간 우호적(Friendly),0,높음,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+31,무기 - 강력한 정신력,무기,힐러,300,평판 상인,검은바위 나락 선술집 로크토스,토륨 대장조합 우호적(Honored),0,중,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+32,무기 - 강력한 지능,무기,캐스터/힐러,300,평판 상인,검은바위 나락 선술집 로크토스,토륨 대장조합 매우 우호적(Revered),0,중,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+33,무기 - 민첩성,무기,도적/사냥꾼/드루이드,290,평판 상인,악령숲 나무구렁 요새 메일로쉬,나무구렁 요새 우호적(Honored),0,높음,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+34,양손 무기 - 민첩성,양손 무기,사냥꾼/드루이드,290,평판 상인,악령숲 나무구렁 요새 메일로쉬,나무구렁 요새 약간 우호적(Friendly),0,높음,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+35,손목 - 마나 재생,손목,힐러,290,평판 상인,은빛 여명회 병참장교,은빛 여명회 우호적(Honored),0,중,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+36,손목 - 치유 강화,손목,힐러,300,평판 상인,은빛 여명회 병참장교,은빛 여명회 매우 우호적(Revered),0,높음,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+37,망토 - 상급 화염 저항력,망토,레이드 탱커,300,평판 상인,실리더스 세나리온 의회; 토륨 대장조합,세나리온 의회 약간 우호적(Friendly) 또는 토륨 대장조합 우호적(Honored),0,중,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+38,망토 - 상급 자연 저항력,망토,레이드 탱커,300,평판 상인,실리더스 세나리온 의회; 토륨 대장조합,세나리온 의회 우호적(Honored) 또는 토륨 대장조합 우호적(Honored),0,중,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+39,반짝이는 마술사 오일,소모품,캐스터,300,평판 상인,가시덤불 골짜기 요잠바 섬 린워쇼,잔달라 부족 우호적(Honored),0,높음,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+40,반짝이는 마나 오일,소모품,힐러,300,평판 상인,가시덤불 골짜기 요잠바 섬 린워쇼,잔달라 부족 우호적(Honored),0,높음,출처 확인,,https://www.zockify.com/forever/professions/enchanting/recipes/
+41,무기 - 주문력 +30,무기,캐스터,300,획득처 미확인,최신 공개 데이터에서 명확한 출처 미확인,없음,0,높음,미확인—구매/파밍 전에 확인,다른 클래식 버전의 드롭처를 포에버에 무단 적용하지 말 것,https://www.zockify.com/forever/professions/enchanting/recipes/
+42,무기 - 치유력 +55,무기,힐러,300,획득처 미확인,최신 공개 데이터에서 명확한 출처 미확인,없음,0,높음,미확인—구매/파밍 전에 확인,다른 클래식 버전의 드롭처를 포에버에 무단 적용하지 말 것,https://www.zockify.com/forever/professions/enchanting/recipes/
+43,장갑 - 암흑 마법 강화,장갑,흑마/암사,300,획득처 미확인,최신 공개 데이터에서 명확한 출처 미확인,없음,0,높음,미확인—구매/파밍 전에 확인,다른 클래식 버전의 드롭처를 포에버에 무단 적용하지 말 것,https://www.zockify.com/forever/professions/enchanting/recipes/
+44,장갑 - 냉기 마법 강화,장갑,법사,300,획득처 미확인,최신 공개 데이터에서 명확한 출처 미확인,없음,0,높음,미확인—구매/파밍 전에 확인,다른 클래식 버전의 드롭처를 포에버에 무단 적용하지 말 것,https://www.zockify.com/forever/professions/enchanting/recipes/
+45,장갑 - 화염 마법 강화,장갑,법사,300,획득처 미확인,최신 공개 데이터에서 명확한 출처 미확인,없음,0,높음,미확인—구매/파밍 전에 확인,다른 클래식 버전의 드롭처를 포에버에 무단 적용하지 말 것,https://www.zockify.com/forever/professions/enchanting/recipes/
+46,장갑 - 치유 강화,장갑,힐러,300,획득처 미확인,최신 공개 데이터에서 명확한 출처 미확인,없음,0,높음,미확인—구매/파밍 전에 확인,다른 클래식 버전의 드롭처를 포에버에 무단 적용하지 말 것,https://www.zockify.com/forever/professions/enchanting/recipes/
+47,장갑 - 최상급 민첩성,장갑,도적/사냥꾼/드루이드,300,획득처 미확인,최신 공개 데이터에서 명확한 출처 미확인,없음,0,높음,미확인—구매/파밍 전에 확인,다른 클래식 버전의 드롭처를 포에버에 무단 적용하지 말 것,https://www.zockify.com/forever/professions/enchanting/recipes/
