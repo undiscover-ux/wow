@@ -13,9 +13,14 @@
       "reputation": "듀로타 보급 및 병참 약간 우호적(Friendly)",
       "merchant_favor": 120,
       "priority": "높음",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "듀로타 보급 및 병참 약간 우호적(Friendly)",
+      "favor_status": "120개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "목걸이 - 치유력",
@@ -27,9 +32,14 @@
       "reputation": "듀로타 보급 및 병참 약간 우호적(Friendly)",
       "merchant_favor": 120,
       "priority": "높음",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "듀로타 보급 및 병참 약간 우호적(Friendly)",
+      "favor_status": "120개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "목걸이 - 힘",
@@ -41,9 +51,14 @@
       "reputation": "듀로타 보급 및 병참 약간 우호적(Friendly)",
       "merchant_favor": 120,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "듀로타 보급 및 병참 약간 우호적(Friendly)",
+      "favor_status": "120개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "목걸이 - 민첩성",
@@ -55,9 +70,14 @@
       "reputation": "듀로타 보급 및 병참 약간 우호적(Friendly)",
       "merchant_favor": 120,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "듀로타 보급 및 병참 약간 우호적(Friendly)",
+      "favor_status": "120개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "목걸이 - 튕겨내기",
@@ -69,9 +89,14 @@
       "reputation": "듀로타 보급 및 병참 약간 우호적(Friendly)",
       "merchant_favor": 120,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "듀로타 보급 및 병참 약간 우호적(Friendly)",
+      "favor_status": "120개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "무기 - 계시",
@@ -83,9 +108,14 @@
       "reputation": "없음",
       "merchant_favor": 45,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "요구 없음",
+      "favor_status": "45개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "무기 - 회복",
@@ -97,9 +127,14 @@
       "reputation": "없음",
       "merchant_favor": 45,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "요구 없음",
+      "favor_status": "45개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "무기 - 통찰",
@@ -111,9 +146,14 @@
       "reputation": "없음",
       "merchant_favor": 45,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "요구 없음",
+      "favor_status": "45개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "장화 - 속도",
@@ -125,9 +165,14 @@
       "reputation": "듀로타 보급 및 병참 우호적(Honored)",
       "merchant_favor": 180,
       "priority": "매우 높음",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "듀로타 보급 및 병참 우호적(Honored)",
+      "favor_status": "180개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "손목 - 상급 주문력",
@@ -139,9 +184,14 @@
       "reputation": "듀로타 보급 및 병참 우호적(Honored)",
       "merchant_favor": 240,
       "priority": "매우 높음",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "듀로타 보급 및 병참 우호적(Honored)",
+      "favor_status": "240개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "손목 - 최상급 지능",
@@ -153,9 +203,14 @@
       "reputation": "듀로타 보급 및 병참 우호적(Honored)",
       "merchant_favor": 240,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "듀로타 보급 및 병참 우호적(Honored)",
+      "favor_status": "240개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "손목 - 최상급 튕겨내기",
@@ -167,9 +222,14 @@
       "reputation": "듀로타 보급 및 병참 우호적(Honored)",
       "merchant_favor": 240,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "듀로타 보급 및 병참 우호적(Honored)",
+      "favor_status": "240개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "망토 - 민첩성",
@@ -181,9 +241,14 @@
       "reputation": "듀로타 보급 및 병참 우호적(Honored)",
       "merchant_favor": 240,
       "priority": "높음",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "듀로타 보급 및 병참 우호적(Honored)",
+      "favor_status": "240개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "장갑 - 비전 마법 강화",
@@ -195,9 +260,14 @@
       "reputation": "듀로타 보급 및 병참 우호적(Honored)",
       "merchant_favor": 240,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "듀로타 보급 및 병참 우호적(Honored)",
+      "favor_status": "240개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "장갑 - 신성 마법 강화",
@@ -209,9 +279,14 @@
       "reputation": "듀로타 보급 및 병참 우호적(Honored)",
       "merchant_favor": 240,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "듀로타 보급 및 병참 우호적(Honored)",
+      "favor_status": "240개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "장갑 - 자연 마법 강화",
@@ -223,9 +298,14 @@
       "reputation": "듀로타 보급 및 병참 우호적(Honored)",
       "merchant_favor": 240,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "듀로타 보급 및 병참 우호적(Honored)",
+      "favor_status": "240개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "장갑 - 최상급 힘",
@@ -237,9 +317,14 @@
       "reputation": "듀로타 보급 및 병참 우호적(Honored)",
       "merchant_favor": 240,
       "priority": "높음",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "듀로타 보급 및 병참 우호적(Honored)",
+      "favor_status": "240개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "보조장비 - 지혜",
@@ -251,9 +336,14 @@
       "reputation": "듀로타 보급 및 병참 우호적(Honored)",
       "merchant_favor": 240,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "듀로타 보급 및 병참 우호적(Honored)",
+      "favor_status": "240개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "양손 무기 - 강력한 주문력",
@@ -265,9 +355,14 @@
       "reputation": "듀로타 보급 및 병참 우호적(Honored)",
       "merchant_favor": 240,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "듀로타 보급 및 병참 우호적(Honored)",
+      "favor_status": "240개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "양손 무기 - 강력한 치유력",
@@ -279,9 +374,14 @@
       "reputation": "듀로타 보급 및 병참 우호적(Honored)",
       "merchant_favor": 240,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "듀로타 보급 및 병참 우호적(Honored)",
+      "favor_status": "240개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "양손 무기 - 주문 폭발",
@@ -293,9 +393,14 @@
       "reputation": "듀로타 보급 및 병참 우호적(Honored)",
       "merchant_favor": 240,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "상인 목록 확인",
       "notes": "",
-      "source_url": "https://www.wow-professions.com/forever/npc/beneris"
+      "source_url": "https://metammo.com/wow-forever/merchants-favor/beneris",
+      "reputation_status": "듀로타 보급 및 병참 우호적(Honored)",
+      "favor_status": "240개",
+      "acquisition_detail": "베네리스에게 상인 호의로 도안 구매. 평판과 호의 모두 충족해야 함.",
+      "source_npc": "베네리스 (Beneris)",
+      "source_zone": "불모의 땅 · 십자로 교차로 서쪽 보급소 (49.6, 29.8)"
     },
     {
       "name_ko": "무기 - 성전사",
@@ -307,9 +412,14 @@
       "reputation": "없음",
       "merchant_favor": 0,
       "priority": "매우 높음",
-      "verification": "출처 확인",
+      "verification": "드롭처 자료 기반",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "요구 없음",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "해당 지역 / 적을 처치하여 도안 획득. 드롭률 및 최신 전리품 표는 게임 내 확인 필요.",
+      "source_npc": "서부 역병지대 붉은십자군 역술사; 동부 역병지대 붉은십자군 대마법사",
+      "source_zone": "서부 역병지대 붉은십자군 역술사; 동부 역병지대 붉은십자군 대마법사"
     },
     {
       "name_ko": "무기 - 생명력 흡수",
@@ -321,9 +431,14 @@
       "reputation": "없음",
       "merchant_favor": 0,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "드롭처 자료 기반",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "요구 없음",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "해당 지역 / 적을 처치하여 도안 획득. 드롭률 및 최신 전리품 표는 게임 내 확인 필요.",
+      "source_npc": "스칼로맨스 일반 몬스터",
+      "source_zone": "스칼로맨스 일반 몬스터"
     },
     {
       "name_ko": "무기 - 최상급 공격력",
@@ -335,9 +450,14 @@
       "reputation": "없음",
       "merchant_favor": 0,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "드롭처 자료 기반",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "요구 없음",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "해당 지역 / 적을 처치하여 도안 획득. 드롭률 및 최신 전리품 표는 게임 내 확인 필요.",
+      "source_npc": "검은바위 첨탑 일반 몬스터",
+      "source_zone": "검은바위 첨탑 일반 몬스터"
     },
     {
       "name_ko": "양손 무기 - 일급 지능",
@@ -349,9 +469,14 @@
       "reputation": "없음",
       "merchant_favor": 0,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "드롭처 자료 기반",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "요구 없음",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "해당 지역 / 적을 처치하여 도안 획득. 드롭률 및 최신 전리품 표는 게임 내 확인 필요.",
+      "source_npc": "스트라솔름 일반 몬스터",
+      "source_zone": "스트라솔름 일반 몬스터"
     },
     {
       "name_ko": "양손 무기 - 일급 정신력",
@@ -363,9 +488,14 @@
       "reputation": "없음",
       "merchant_favor": 0,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "드롭처 자료 기반",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "요구 없음",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "해당 지역 / 적을 처치하여 도안 획득. 드롭률 및 최신 전리품 표는 게임 내 확인 필요.",
+      "source_npc": "스칼로맨스 일반 몬스터",
+      "source_zone": "스칼로맨스 일반 몬스터"
     },
     {
       "name_ko": "무기 - 냉기의 한기",
@@ -377,9 +507,14 @@
       "reputation": "없음",
       "merchant_favor": 0,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "드롭처 자료 기반",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "요구 없음",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "해당 지역 / 적을 처치하여 도안 획득. 드롭률 및 최신 전리품 표는 게임 내 확인 필요.",
+      "source_npc": "여명의 설원 고통받는 명가의 영혼(Anguished Highborne)",
+      "source_zone": "여명의 설원 고통받는 명가의 영혼(Anguished Highborne)"
     },
     {
       "name_ko": "양손 무기 - 힘",
@@ -391,9 +526,14 @@
       "reputation": "없음",
       "merchant_favor": 0,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "드롭처 자료 기반",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "요구 없음",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "해당 지역 / 적을 처치하여 도안 획득. 드롭률 및 최신 전리품 표는 게임 내 확인 필요.",
+      "source_npc": "스칼로맨스 Spectral Tutor",
+      "source_zone": "스칼로맨스 Spectral Tutor"
     },
     {
       "name_ko": "장갑 - 위협 수준",
@@ -405,9 +545,14 @@
       "reputation": "없음",
       "merchant_favor": 0,
       "priority": "높음",
-      "verification": "출처 확인",
+      "verification": "드롭처 자료 기반",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "요구 없음",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "해당 지역 / 적을 처치하여 도안 획득. 드롭률 및 최신 전리품 표는 게임 내 확인 필요.",
+      "source_npc": "안퀴라즈 사원 제왕 베크닐라쉬",
+      "source_zone": "안퀴라즈 사원 제왕 베크닐라쉬"
     },
     {
       "name_ko": "망토 - 미묘함",
@@ -419,9 +564,14 @@
       "reputation": "없음",
       "merchant_favor": 0,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "드롭처 자료 기반",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "요구 없음",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "해당 지역 / 적을 처치하여 도안 획득. 드롭률 및 최신 전리품 표는 게임 내 확인 필요.",
+      "source_npc": "안퀴라즈 사원 제왕 베클로어",
+      "source_zone": "안퀴라즈 사원 제왕 베클로어"
     },
     {
       "name_ko": "무기 - 힘",
@@ -433,9 +583,14 @@
       "reputation": "토륨 대장조합 약간 우호적(Friendly)",
       "merchant_favor": 0,
       "priority": "높음",
-      "verification": "출처 확인",
+      "verification": "자료 기반 · 서버 확인 권장",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "토륨 대장조합 약간 우호적(Friendly)",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "로크토스 다크바게이너 (Lokhtos Darkbargainer)에게 평판 조건을 달성한 뒤 구매.",
+      "source_npc": "로크토스 다크바게이너 (Lokhtos Darkbargainer)",
+      "source_zone": "검은바위 나락 · 선술집"
     },
     {
       "name_ko": "무기 - 강력한 정신력",
@@ -447,9 +602,14 @@
       "reputation": "토륨 대장조합 우호적(Honored)",
       "merchant_favor": 0,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "자료 기반 · 서버 확인 권장",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "토륨 대장조합 우호적(Honored)",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "로크토스 다크바게이너 (Lokhtos Darkbargainer)에게 평판 조건을 달성한 뒤 구매.",
+      "source_npc": "로크토스 다크바게이너 (Lokhtos Darkbargainer)",
+      "source_zone": "검은바위 나락 · 선술집"
     },
     {
       "name_ko": "무기 - 강력한 지능",
@@ -461,9 +621,14 @@
       "reputation": "토륨 대장조합 매우 우호적(Revered)",
       "merchant_favor": 0,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "자료 기반 · 서버 확인 권장",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "토륨 대장조합 매우 우호적(Revered)",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "로크토스 다크바게이너 (Lokhtos Darkbargainer)에게 평판 조건을 달성한 뒤 구매.",
+      "source_npc": "로크토스 다크바게이너 (Lokhtos Darkbargainer)",
+      "source_zone": "검은바위 나락 · 선술집"
     },
     {
       "name_ko": "무기 - 민첩성",
@@ -475,9 +640,14 @@
       "reputation": "나무구렁 요새 우호적(Honored)",
       "merchant_favor": 0,
       "priority": "높음",
-      "verification": "출처 확인",
+      "verification": "자료 기반 · 서버 확인 권장",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "나무구렁 요새 우호적(Honored)",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "메일로쉬 (Meilosh)에게 평판 조건을 달성한 뒤 구매.",
+      "source_npc": "메일로쉬 (Meilosh)",
+      "source_zone": "악령숲 · 나무구렁 요새"
     },
     {
       "name_ko": "양손 무기 - 민첩성",
@@ -489,9 +659,14 @@
       "reputation": "나무구렁 요새 약간 우호적(Friendly)",
       "merchant_favor": 0,
       "priority": "높음",
-      "verification": "출처 확인",
+      "verification": "자료 기반 · 서버 확인 권장",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "나무구렁 요새 약간 우호적(Friendly)",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "메일로쉬 (Meilosh)에게 평판 조건을 달성한 뒤 구매.",
+      "source_npc": "메일로쉬 (Meilosh)",
+      "source_zone": "악령숲 · 나무구렁 요새"
     },
     {
       "name_ko": "손목 - 마나 재생",
@@ -503,9 +678,14 @@
       "reputation": "은빛 여명회 우호적(Honored)",
       "merchant_favor": 0,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "자료 기반 · 서버 확인 권장",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "은빛 여명회 우호적(Honored)",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "은빛 여명회 병참장교에게 평판 조건을 달성한 뒤 구매.",
+      "source_npc": "은빛 여명회 병참장교",
+      "source_zone": "동부 역병지대 · 희망의 빛 예배당 / 서부 역병지대 · 서리바람 야영지 (진영별 확인)"
     },
     {
       "name_ko": "손목 - 치유 강화",
@@ -517,9 +697,14 @@
       "reputation": "은빛 여명회 매우 우호적(Revered)",
       "merchant_favor": 0,
       "priority": "높음",
-      "verification": "출처 확인",
+      "verification": "자료 기반 · 서버 확인 권장",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "은빛 여명회 매우 우호적(Revered)",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "은빛 여명회 병참장교에게 평판 조건을 달성한 뒤 구매.",
+      "source_npc": "은빛 여명회 병참장교",
+      "source_zone": "동부 역병지대 · 희망의 빛 예배당 / 서부 역병지대 · 서리바람 야영지 (진영별 확인)"
     },
     {
       "name_ko": "망토 - 상급 화염 저항력",
@@ -531,9 +716,14 @@
       "reputation": "세나리온 의회 약간 우호적(Friendly) 또는 토륨 대장조합 우호적(Honored)",
       "merchant_favor": 0,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "자료 기반 · 서버 확인 권장",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "세나리온 의회 약간 우호적(Friendly) 또는 토륨 대장조합 우호적(Honored)",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "세나리온 의회 / 토륨 대장조합 상인 (판매처 재확인 필요)에게 평판 조건을 달성한 뒤 구매.",
+      "source_npc": "세나리온 의회 / 토륨 대장조합 상인 (판매처 재확인 필요)",
+      "source_zone": "실리더스 / 검은바위 나락"
     },
     {
       "name_ko": "망토 - 상급 자연 저항력",
@@ -545,9 +735,14 @@
       "reputation": "세나리온 의회 우호적(Honored) 또는 토륨 대장조합 우호적(Honored)",
       "merchant_favor": 0,
       "priority": "중",
-      "verification": "출처 확인",
+      "verification": "자료 기반 · 서버 확인 권장",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "세나리온 의회 우호적(Honored) 또는 토륨 대장조합 우호적(Honored)",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "세나리온 의회 / 토륨 대장조합 상인 (판매처 재확인 필요)에게 평판 조건을 달성한 뒤 구매.",
+      "source_npc": "세나리온 의회 / 토륨 대장조합 상인 (판매처 재확인 필요)",
+      "source_zone": "실리더스 / 검은바위 나락"
     },
     {
       "name_ko": "반짝이는 마술사 오일",
@@ -559,9 +754,14 @@
       "reputation": "잔달라 부족 우호적(Honored)",
       "merchant_favor": 0,
       "priority": "높음",
-      "verification": "출처 확인",
+      "verification": "자료 기반 · 서버 확인 권장",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "잔달라 부족 우호적(Honored)",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "린워쇼 (Rin'wosho)에게 평판 조건을 달성한 뒤 구매.",
+      "source_npc": "린워쇼 (Rin'wosho)",
+      "source_zone": "가시덤불 골짜기 · 요잠바 섬"
     },
     {
       "name_ko": "반짝이는 마나 오일",
@@ -573,9 +773,14 @@
       "reputation": "잔달라 부족 우호적(Honored)",
       "merchant_favor": 0,
       "priority": "높음",
-      "verification": "출처 확인",
+      "verification": "자료 기반 · 서버 확인 권장",
       "notes": "",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "잔달라 부족 우호적(Honored)",
+      "favor_status": "해당 없음",
+      "acquisition_detail": "린워쇼 (Rin'wosho)에게 평판 조건을 달성한 뒤 구매.",
+      "source_npc": "린워쇼 (Rin'wosho)",
+      "source_zone": "가시덤불 골짜기 · 요잠바 섬"
     },
     {
       "name_ko": "무기 - 주문력 +30",
@@ -584,12 +789,17 @@
       "skill": 300,
       "source_type": "획득처 미확인",
       "source_location": "최신 공개 데이터에서 명확한 출처 미확인",
-      "reputation": "없음",
+      "reputation": "미확인",
       "merchant_favor": 0,
       "priority": "높음",
-      "verification": "미확인—구매/파밍 전에 확인",
+      "verification": "획득 조건 미확인",
       "notes": "다른 클래식 버전의 드롭처를 포에버에 무단 적용하지 말 것",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "미확인",
+      "favor_status": "미확인",
+      "acquisition_detail": "포에버 서버 고유의 정확한 드롭 보스·판매처·평판 조건 미확인. 클래식 버전 정보를 그대로 적용하지 않음.",
+      "source_npc": "미확인",
+      "source_zone": "미확인"
     },
     {
       "name_ko": "무기 - 치유력 +55",
@@ -598,12 +808,17 @@
       "skill": 300,
       "source_type": "획득처 미확인",
       "source_location": "최신 공개 데이터에서 명확한 출처 미확인",
-      "reputation": "없음",
+      "reputation": "미확인",
       "merchant_favor": 0,
       "priority": "높음",
-      "verification": "미확인—구매/파밍 전에 확인",
+      "verification": "획득 조건 미확인",
       "notes": "다른 클래식 버전의 드롭처를 포에버에 무단 적용하지 말 것",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "미확인",
+      "favor_status": "미확인",
+      "acquisition_detail": "포에버 서버 고유의 정확한 드롭 보스·판매처·평판 조건 미확인. 클래식 버전 정보를 그대로 적용하지 않음.",
+      "source_npc": "미확인",
+      "source_zone": "미확인"
     },
     {
       "name_ko": "장갑 - 암흑 마법 강화",
@@ -612,12 +827,17 @@
       "skill": 300,
       "source_type": "획득처 미확인",
       "source_location": "최신 공개 데이터에서 명확한 출처 미확인",
-      "reputation": "없음",
+      "reputation": "미확인",
       "merchant_favor": 0,
       "priority": "높음",
-      "verification": "미확인—구매/파밍 전에 확인",
+      "verification": "획득 조건 미확인",
       "notes": "다른 클래식 버전의 드롭처를 포에버에 무단 적용하지 말 것",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "미확인",
+      "favor_status": "미확인",
+      "acquisition_detail": "포에버 서버 고유의 정확한 드롭 보스·판매처·평판 조건 미확인. 클래식 버전 정보를 그대로 적용하지 않음.",
+      "source_npc": "미확인",
+      "source_zone": "미확인"
     },
     {
       "name_ko": "장갑 - 냉기 마법 강화",
@@ -626,12 +846,17 @@
       "skill": 300,
       "source_type": "획득처 미확인",
       "source_location": "최신 공개 데이터에서 명확한 출처 미확인",
-      "reputation": "없음",
+      "reputation": "미확인",
       "merchant_favor": 0,
       "priority": "높음",
-      "verification": "미확인—구매/파밍 전에 확인",
+      "verification": "획득 조건 미확인",
       "notes": "다른 클래식 버전의 드롭처를 포에버에 무단 적용하지 말 것",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "미확인",
+      "favor_status": "미확인",
+      "acquisition_detail": "포에버 서버 고유의 정확한 드롭 보스·판매처·평판 조건 미확인. 클래식 버전 정보를 그대로 적용하지 않음.",
+      "source_npc": "미확인",
+      "source_zone": "미확인"
     },
     {
       "name_ko": "장갑 - 화염 마법 강화",
@@ -640,12 +865,17 @@
       "skill": 300,
       "source_type": "획득처 미확인",
       "source_location": "최신 공개 데이터에서 명확한 출처 미확인",
-      "reputation": "없음",
+      "reputation": "미확인",
       "merchant_favor": 0,
       "priority": "높음",
-      "verification": "미확인—구매/파밍 전에 확인",
+      "verification": "획득 조건 미확인",
       "notes": "다른 클래식 버전의 드롭처를 포에버에 무단 적용하지 말 것",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "미확인",
+      "favor_status": "미확인",
+      "acquisition_detail": "포에버 서버 고유의 정확한 드롭 보스·판매처·평판 조건 미확인. 클래식 버전 정보를 그대로 적용하지 않음.",
+      "source_npc": "미확인",
+      "source_zone": "미확인"
     },
     {
       "name_ko": "장갑 - 치유 강화",
@@ -654,12 +884,17 @@
       "skill": 300,
       "source_type": "획득처 미확인",
       "source_location": "최신 공개 데이터에서 명확한 출처 미확인",
-      "reputation": "없음",
+      "reputation": "미확인",
       "merchant_favor": 0,
       "priority": "높음",
-      "verification": "미확인—구매/파밍 전에 확인",
+      "verification": "획득 조건 미확인",
       "notes": "다른 클래식 버전의 드롭처를 포에버에 무단 적용하지 말 것",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "미확인",
+      "favor_status": "미확인",
+      "acquisition_detail": "포에버 서버 고유의 정확한 드롭 보스·판매처·평판 조건 미확인. 클래식 버전 정보를 그대로 적용하지 않음.",
+      "source_npc": "미확인",
+      "source_zone": "미확인"
     },
     {
       "name_ko": "장갑 - 최상급 민첩성",
@@ -668,12 +903,19 @@
       "skill": 300,
       "source_type": "획득처 미확인",
       "source_location": "최신 공개 데이터에서 명확한 출처 미확인",
-      "reputation": "없음",
+      "reputation": "미확인",
       "merchant_favor": 0,
       "priority": "높음",
-      "verification": "미확인—구매/파밍 전에 확인",
+      "verification": "획득 조건 미확인",
       "notes": "다른 클래식 버전의 드롭처를 포에버에 무단 적용하지 말 것",
-      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/"
+      "source_url": "https://www.zockify.com/forever/professions/enchanting/recipes/",
+      "reputation_status": "미확인",
+      "favor_status": "미확인",
+      "acquisition_detail": "포에버 서버 고유의 정확한 드롭 보스·판매처·평판 조건 미확인. 클래식 버전 정보를 그대로 적용하지 않음.",
+      "source_npc": "미확인",
+      "source_zone": "미확인"
     }
-  ]
+  ],
+  "data_updated_at": "2026-12-10",
+  "research_note": "상인 호의 가격·평판은 2026-11-29 라이브 클라이언트 확인 자료, 기타 클래식 기원 도안은 커뮤니티 목록 기반으로 서버에서 재확인 필요."
 }
